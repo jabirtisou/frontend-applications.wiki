@@ -1,1 +1,4 @@
-Concept
+# 🍔🍔🍔 Big Mac Price Index 🍔🍔🍔
+
+Mijn concept is om verschillende manieren de big Mac prijzen wereldwijd te gaan visualiseren. Ik gebruik hiervoor de data die gemaakt is door [The Economist](https://github.com/TheEconomist/big-mac-data). Aller eerst heb ik een barchart gemaakt waar ik een specifieke jaar kan kiezen waaruit per land de prijs getoond wordt. Ook heb ik een linechartt gemaakt waar ik een land kan uitkiezen. Bij het kiezen van een specifiek land wordt de prijzen van alle jaren in een mooie linechart getoond.
+<img src='https://github.com/jabirtisou/frontend-applications/blob/main/Wiki_images/BarChart.png' width='40%'><img src='https://github.com/jabirtisou/frontend-applications/blob/main/Wiki_images/LineChart.png' width='54%'>
