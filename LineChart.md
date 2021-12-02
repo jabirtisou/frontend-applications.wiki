@@ -100,3 +100,20 @@ De data die ik fetch sla ik tijdelijk op door middel van een usestate(). Ook het
  const [data, setData] = useState([]);
  const [selectedCountry, setSelectedCountry] = useState('Argentina');
 ```
+
+Mijn dropdown menu laat ik mappen door de landen namen die beschikbaar zijn in mijn dataset.
+```js
+<select
+        name='country'
+        id='country'
+        value={selectedCountry}
+        onChange={handleCountryChange}
+      >
+        <option value=''>Select Country</option>
+        {[...new Set(data.map((d) => d.name))].map((d) => (
+          <option key={d} value={d}>
+            {d}
+          </option>
+        ))}
+      </select>
+```
