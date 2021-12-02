@@ -1,1 +1,3 @@
-Doel
+Het doel van dit project is om een volledige applicatie te maken die bestaat uit het ophalen van data en het verwerken in een visualisatie met D3. Deze visualisatie moest ik uiteindelijk verwerken in een Framework naar keuze. Ik heb dit gedaan in React. Dit moest gebeuren in 6 weken tijd. Om van scratch data te gaan cleanen en daarna te visualiseren met D3.
+
+<img src='https://images.squarespace-cdn.com/content/v1/56cdb491a3360cdd18de5e16/1528207768726-8TX1YC98RV6KC99EWYP6/react_d3_love.png?format=1000w' width='150%'>
