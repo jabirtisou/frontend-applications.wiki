@@ -92,18 +92,15 @@ export const getData = async () => {
 
 ### Data toevoegen in chart
 
-Om mijn data in te laden in app.js. Importeer ik hem bovenaan.
+Om mijn data in te laden in app.js. Importeer ik hem bovenaan in app.js
 
 ```js
 import { getData } from "./fetch";
 ```
 
-Nu kan ik getdata toewijzen aan een variabel genaamd data.
 
-```js
-const data = await getData();
-```
-
+### UseEffect
+Nu kan ik getdata toewijzen aan een variabel genaamd data in een aseffect()
 In App.js wordt de functie fetchData() geactiveerd in een useEffect() om dit vervolgens in een usestate op te gaan slaan.
 ```js
 useEffect(() => {
@@ -117,6 +114,8 @@ useEffect(() => {
   }, [year]);
 ```
 
+### UseState
+Met een useState hook kan je data opslaan in een variabel om het renderen te laten werken in react. Als de data wordt verandert met gebruik van een usestate zal deze hoek een trigger geven om de component te re-renderen. 
 ```js
   const [barData, setBarData] = useState(null);
 ```
